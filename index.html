@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dommaniuplation</title>
+
+    <style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: grey;
+    display: flex;
+    justify-content: center;
+    margin-top: 4vw;
+}
+
+.box{
+    height: 400px;
+    width: 250px;
+    padding: 10px;
+    padding-top: 20px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 10px;
+}
+
+
+.output-box{
+    height: 40px;
+    width: 100%;
+    /* background-color: rgb(87, 86, 86); */
+    background-color: rgb(57, 255, 179) ;
+
+    border-radius: 15px;
+    overflow: hidden;
+}
+.output-box input{
+    height: 100%;
+    width: 100%;
+    border: none;
+    font-size: 20px;
+    padding-left: 1vw;
+}
+.input-box{
+    margin-top: 20px;
+    height: 80%;
+    width: 100%;
+    border: 1px solid black;
+    padding: 5px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+}
+.grid-box{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border-radius: 5px;
+    height: 50px;
+    width: 50px;
+    font-size: 35px;
+    /* padding-left: 15px; */
+    text-align: center;
+    overflow: hidden;
+}
+.grid-box button{
+    color: white;
+    background-color: rgb(63, 63, 63);
+    height: 100%;
+    width: 100%;
+
+}
+#clear{
+    background-color: rgb(185, 10, 10);
+}
+
+#plus{
+    background-color: rgba(247, 190, 33, 0.919);
+}
+#equals{
+    background-color: green;
+}
+
+
+
+
+
+    </style>
+</head>
+<body>
+
+<div class="box">
+
+    <div class="output-box">
+
+<input type="text" id="input">
+
+
+    </div>
+    <div class="input-box">
+
+        <div class="grid-box"><button id="clear" onclick="clr()">clear</button>
+</div>
+        <div class="grid-box"><button onclick="setop('')">()</button>
+</div>
+        <div class="grid-box"><button onclick="setop('%')">%</button>
+</div>
+        <div class="grid-box"><button id="plus" onclick="setop('/')">/</button>
+</div>
+        <div class="grid-box"> <button id="no1" onclick="setvalue('1')">1</button></div>
+        <div class="grid-box"><button id="no1" onclick="setvalue('2')">2</button></div>
+        <div class="grid-box"><button id="no1" onclick="setvalue('3')">3</button></div>
+        <div class="grid-box"><button id="plus" onclick="setop('*')">*</button>
+</div>
+        <div class="grid-box"><button id="no1" onclick="setvalue('4')">4</button></div>
+        <div class="grid-box"><button id="no1" onclick="setvalue('5')">5</button></div>
+        <div class="grid-box"><button id="no1" onclick="setvalue('6')">6</button></div>
+        <div class="grid-box"><button id="plus" onclick="setop('-')">-</button>
+</div>
+        <div class="grid-box"><button id="no1" onclick="setvalue('7')">7</button></div>
+        <div class="grid-box"><button id="no1" onclick="setvalue('8')">8</button></div>
+        <div class="grid-box"><button id="no1" onclick="setvalue('9')">9</button></div>
+        <div class="grid-box"><button id="plus" onclick="setop('+')">+</button>
+</div>
+        <div class="grid-box"><button id="backspace" onclick="slc()">←</button>
+</div>
+        <div class="grid-box"><button id="no1" onclick="setvalue('0')">0</button></div>
+        <div class="grid-box"><button id="no2" onclick="setvalue('.')">.</button>
+</div>
+        <div class="grid-box"><button id="equals" onclick="calculate()">=</button>
+</div>
+
+    </div>
+
+</div>
+    <script src="/script.js"></script>
+</body>
+</html>
